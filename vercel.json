@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/app" }
+  ],
+  "functions": {
+    "app.py": {
+      "maxDuration": 30,
+      "includeFiles": "{index.html,aabezar_organics_data.txt}"
+    }
+  }
+}
