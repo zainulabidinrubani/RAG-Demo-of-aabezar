@@ -1,0 +1,191 @@
+==============================================================================================================
+AAB-E-ZAR ORGANICS  |  WEBSITE DATA EXPORT FOR DASHBOARD (CLEANED)
+source: https://aabezarorganics.com  |  scraped: 2026-12-14  |  platform: Shopify  |  currency: PKR (Rs.)
+==============================================================================================================
+
+[1] PRODUCT LINKS (7)
+no | product_name | url
+1 | AAB-E-ZAR Premium Honey Spoons | https://aabezarorganics.com/products/aab-e-zar-premium-honey-spoons
+2 | AAB-E-ZAR Premium Nutty Sidr Honey | https://aabezarorganics.com/products/aab-e-zar-premium-nutty-sidr-honey
+3 | AAB-E-ZAR Premium Nutty Shaftal Honey | https://aabezarorganics.com/products/aab-e-zar-premium-nutty-honey
+4 | AAB-E-ZAR Premium Shaftal Honey | https://aabezarorganics.com/products/aab-e-zar-premium-shiftal-honey
+5 | AAB-E-ZAR Premium Sidr Honey | https://aabezarorganics.com/products/aab-e-zar-premium-sidr-honey
+6 | AAB-E-ZAR ORGANICS – Nutty Honey Bites | https://aabezarorganics.com/products/aab-e-zar-organics-nutty-honey-bites
+7 | AAB-E-ZAR Honey Duo Bundle (500g + 500g) | https://aabezarorganics.com/products/aab-e-zar-honey-duo
+contact_page_url: https://aabezarorganics.com/pages/contact
+about_page_url: https://aabezarorganics.com/pages/about-us
+
+[2] PRODUCT LIST (summary)
+product_id | handle | product_name | tag | collections | variants_count | min_price_pkr | max_price_pkr | currency | all_variants_in_stock | image_count
+15379825721657 | aab-e-zar-premium-honey-spoons | AAB-E-ZAR Premium Honey Spoons | honey | honey | 6 | 999.00 | 1999.00 | PKR | yes | 7
+15379825787193 | aab-e-zar-premium-nutty-sidr-honey | AAB-E-ZAR Premium Nutty Sidr Honey | honey | honey | 2 | 3999.00 | 6499.00 | PKR | yes | 2
+15379825885497 | aab-e-zar-premium-nutty-honey | AAB-E-ZAR Premium Nutty Shaftal Honey | honey | honey | 2 | 2999.00 | 4999.00 | PKR | yes | 2
+15379825918265 | aab-e-zar-premium-shiftal-honey | AAB-E-ZAR Premium Shaftal Honey | honey | honey | 3 | 1450.00 | 4349.00 | PKR | yes | 3
+15379825951033 | aab-e-zar-premium-sidr-honey | AAB-E-ZAR Premium Sidr Honey | honey | honey | 3 | 1850.00 | 5199.00 | PKR | yes | 3
+15385830588729 | aab-e-zar-organics-nutty-honey-bites | AAB-E-ZAR ORGANICS – Nutty Honey Bites | honey | honey | 2 | 1199.00 | 1799.00 | PKR | yes | 3
+15379825852729 | aab-e-zar-honey-duo | AAB-E-ZAR Honey Duo Bundle (500g + 500g) | none | bundle-deals | 1 | 6499.00 | 6499.00 | PKR | yes | 1
+
+[3] PRODUCT DETAILS (full)
+--------------------------------------------------------------------------------------------------------------
+PRODUCT 1: AAB-E-ZAR Premium Honey Spoons
+product_id: 15379825721657 | handle: aab-e-zar-premium-honey-spoons
+url: https://aabezarorganics.com/products/aab-e-zar-premium-honey-spoons
+vendor: AAB-E-ZAR Organics | category: Honey | tags: honey
+published_at: 2026-09-28 | created_at: 2026-09-28
+options: Honey Spoon Set (10 Spoons, 15 Spoons, 20 Spoons) | Honey Type (Sidr Honey, Shaftal Honey)
+images:
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/Untitleddesign_1.png?v=1790571917
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/Sidr_10.png?v=1790571916
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/shiftal_10.png?v=1790571917
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/Sidr_15.png?v=1790571916
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/shiftal_15.png?v=1790571916
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/Sidr_20.png?v=1790571917
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/shiftal_20.png?v=1790571916
+variants:
+  variant_id | variant_title | option_values | sku | price_pkr | compare_at_price_pkr | discount_pct | available
+  67550589190457 | 10 Spoons / Sidr Honey | Honey Spoon Set=10 Spoons; Honey Type=Sidr Honey | AAB-HS-SID-10 | 1099.00 | 1200.00 | 8.4 | in_stock
+  67550589223225 | 10 Spoons / Shaftal Honey | Honey Spoon Set=10 Spoons; Honey Type=Shaftal Honey | AAB-HS-SHF-10 | 999.00 | 1100.00 | 9.2 | in_stock
+  67550589255993 | 15 Spoons / Sidr Honey | Honey Spoon Set=15 Spoons; Honey Type=Sidr Honey | AAB-HS-SID-15 | 1549.00 | 1650.00 | 6.1 | in_stock
+  67550589288761 | 15 Spoons / Shaftal Honey | Honey Spoon Set=15 Spoons; Honey Type=Shaftal Honey | AAB-HS-SHF-15 | 1399.00 | 1500.00 | 6.7 | in_stock
+  67550589321529 | 20 Spoons / Sidr Honey | Honey Spoon Set=20 Spoons; Honey Type=Sidr Honey | AAB-HS-SID-20 | 1999.00 | 2100.00 | 4.8 | in_stock
+  67550589354297 | 20 Spoons / Shaftal Honey | Honey Spoon Set=20 Spoons; Honey Type=Shaftal Honey | AAB-HS-SHF-20 | 1799.00 | 1900.00 | 5.3 | in_stock
+description:
+  AAB-E-ZAR Honey Spoons — Pure Honey, Anytime, Anywhere. || Enjoy the goodness of real honey in a clean, convenient and mess-free format. AAB-E-ZAR Honey Spoons are designed for easy everyday use — at home, at work, while travelling, or whenever you want a quick taste of pure honey. || Why You'll Love Them: || - 100% Pure Honey || - Raw & Real Honey || - Individually Packed for Convenience || - Hygienic & Mess-Free || - Easy to Carry & Enjoy || - Lab Tested Honey || - Perfect for Home, Office & Travel || Small Spoon. Big Goodness. || Pure by Nature. Trusted by Quality.
+--------------------------------------------------------------------------------------------------------------
+PRODUCT 2: AAB-E-ZAR Premium Nutty Sidr Honey
+product_id: 15379825787193 | handle: aab-e-zar-premium-nutty-sidr-honey
+url: https://aabezarorganics.com/products/aab-e-zar-premium-nutty-sidr-honey
+vendor: AAB-E-ZAR Organics | category: Honey | tags: honey
+published_at: 2026-09-28 | created_at: 2026-09-28
+options: Net Weight (500g (1 Premium Glass Jar), 1kg (2 Premium Glass Jars))
+images:
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/NuttySidr500g.png?v=1790571918
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/NuttySidr1kg.png?v=1790571919
+variants:
+  variant_id | variant_title | option_values | sku | price_pkr | compare_at_price_pkr | discount_pct | available
+  67550589419833 | 500g (1 Premium Glass Jar) | Net Weight=500g (1 Premium Glass Jar) | AAB-NSH-500 | 3999.00 | 4500.00 | 11.1 | in_stock
+  67550589452601 | 1kg (2 Premium Glass Jars) | Net Weight=1kg (2 Premium Glass Jars) | AAB-NSH-1000 | 6499.00 | 7000.00 | 7.2 | in_stock
+description:
+  🥜🍯 AAB-E-ZAR Premium Nutty Sidr Honey Enjoy the perfect combination of 100% pure raw Sidr honey and carefully selected premium nuts. Our Nutty Honey is crafted to deliver a rich, delicious taste while providing natural energy and wholesome nutrition in every spoon. || Made with raw, unfiltered honey and high-quality nuts, this blend contains no artificial flavors, preservatives, or added refined sugar. Every jar is prepared with care to ensure freshness, quality, and exceptional taste. || Ingredients ✔ Pure Raw Sidr Honey || ✔ Almonds || ✔ Cashews || ✔ Pistachios || ✔ Walnuts || Why You'll Love It ✔ Made with 100% Pure Honey || ✔ Premium Mixed Nuts || ✔ Rich in Natural Energy || ✔ No Artificial Preservatives || ✔ No Added Refined Sugar || ✔ Carefully Prepared || ✔ Packed in Pakistan || Perfect For • Breakfast || • Milk & Yogurt || • Toast || • Healthy Snacks || • Daily Energy Boost
+--------------------------------------------------------------------------------------------------------------
+PRODUCT 3: AAB-E-ZAR Premium Nutty Shaftal Honey
+product_id: 15379825885497 | handle: aab-e-zar-premium-nutty-honey
+url: https://aabezarorganics.com/products/aab-e-zar-premium-nutty-honey
+vendor: AAB-E-ZAR Organics | category: Honey | tags: honey
+published_at: 2026-09-28 | created_at: 2026-09-28
+options: Net Weight (500g (1 Premium Glass Jars), 1kg (2 Premium Glass Jars))
+images:
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/ChatGPTImageJul26_2026_02_25_29PM.png?v=1790571920
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/ChatGPTImageJul26_2026_02_25_13PM.png?v=1790571921
+variants:
+  variant_id | variant_title | option_values | sku | price_pkr | compare_at_price_pkr | discount_pct | available
+  67550589583673 | 500g (1 Premium Glass Jars) | Net Weight=500g (1 Premium Glass Jars) | AAB-NST-500 | 2999.00 | 3500.00 | 14.3 | in_stock
+  67550589616441 | 1kg (2 Premium Glass Jars) | Net Weight=1kg (2 Premium Glass Jars) | AAB-NST-1000 | 4999.00 | 5999.00 | 16.7 | in_stock
+description:
+  🥜🍯 AAB-E-ZAR Premium Nutty Shaftal Honey Enjoy the perfect combination of 100% pure raw Shaftal honey and carefully selected premium nuts. Our Nutty Honey is crafted to deliver a rich, delicious taste while providing natural energy and wholesome nutrition in every spoon. || Made with raw, unfiltered honey and high-quality nuts, this blend contains no artificial flavors, preservatives, or added refined sugar. Every jar is prepared with care to ensure freshness, quality, and exceptional taste. || Ingredients ✔ Pure Raw Shaftal Honey || ✔ Almonds || ✔ Cashews || ✔ Pistachios || ✔ Walnuts || Why You'll Love It ✔ Made with 100% Pure Honey || ✔ Premium Mixed Nuts || ✔ Rich in Natural Energy || ✔ No Artificial Preservatives || ✔ No Added Refined Sugar || ✔ Carefully Prepared || ✔ Packed in Pakistan || Perfect For • Breakfast || • Milk & Yogurt || • Toast || • Healthy Snacks || • Daily Energy Boost
+--------------------------------------------------------------------------------------------------------------
+PRODUCT 4: AAB-E-ZAR Premium Shaftal Honey
+product_id: 15379825918265 | handle: aab-e-zar-premium-shiftal-honey
+url: https://aabezarorganics.com/products/aab-e-zar-premium-shiftal-honey
+vendor: AAB-E-ZAR Organics | category: Honey | tags: honey
+published_at: 2026-09-28 | created_at: 2026-09-28
+options: Net Weight (250g (1 Premium Glass Jar), 500g (1 Premium Glass Jar), 1kg (2 Premium Glass Jars))
+images:
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/ChatGPT_Image_Jul_25_2026_05_08_13_PM_f50482c2-3e53-445e-a05e-0580f6a0b8a6.png?v=1790571921
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/ChatGPT_Image_Jul_25_2026_05_10_50_PM_d0cbab6c-d0c6-42d1-9a9d-17cdcd845df5.png?v=1790571921
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/ChatGPT_Image_Jul_25_2026_05_08_10_PM_bf3d6796-c3bb-43c2-96a9-50088f96be4c.png?v=1790571921
+variants:
+  variant_id | variant_title | option_values | sku | price_pkr | compare_at_price_pkr | discount_pct | available
+  67550589649209 | 250g (1 Premium Glass Jar) | Net Weight=250g (1 Premium Glass Jar) | AAB-ST-250 | 1450.00 | 1700.00 | 14.7 | in_stock
+  67550589681977 | 500g (1 Premium Glass Jar) | Net Weight=500g (1 Premium Glass Jar) | AAB-ST-500 | 2399.00 | 2700.00 | 11.1 | in_stock
+  67550589714745 | 1kg (2 Premium Glass Jars) | Net Weight=1kg (2 Premium Glass Jars) | AAB-ST-1000 | 4349.00 | 4900.00 | 11.2 | in_stock
+description:
+  🍯 AAB-E-ZAR Premium Shaftal Honey Discover the smooth, naturally sweet taste of our Premium Shaftal Honey, carefully sourced and packed to preserve its original purity and freshness. Known for its light flavor and rich nutritional profile, this honey is naturally packed with enzymes, antioxidants, vitamins, and minerals. || Every jar is raw, unfiltered, and professionally lab tested to ensure exceptional quality. Free from added sugar, preservatives, and artificial ingredients, it is a delicious and healthy choice for everyday use. || Why You'll Love It ✔ 100% Pure & Natural || ✔ Raw & Unfiltered || ✔ Lab Tested for Purity || ✔ No Added Sugar || ✔ No Preservatives || ✔ Naturally Rich in Enzymes || ✔ Carefully Packed in Pakistan || Perfect For • Daily wellness || • Tea & beverages || • Breakfast || • Natural sweetener || • Family use
+--------------------------------------------------------------------------------------------------------------
+PRODUCT 5: AAB-E-ZAR Premium Sidr Honey
+product_id: 15379825951033 | handle: aab-e-zar-premium-sidr-honey
+url: https://aabezarorganics.com/products/aab-e-zar-premium-sidr-honey
+vendor: AAB-E-ZAR Organics | category: Honey | tags: honey
+published_at: 2026-09-28 | created_at: 2026-09-28
+options: Net Weight (250g (1 Premium Glass Jar), 500g (1 Premium Glass Jar), 1kg (2 Premium Glass Jars))
+images:
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/ChatGPT_Image_Jul_25_2026_05_25_21_PM.png?v=1790571922
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/ChatGPT_Image_Jul_25_2026_05_10_57_PM_8a1a5f43-e0f6-4865-8274-596847de4682.png?v=1790571922
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/ChatGPT_Image_Jul_25_2026_05_08_03_PM_8287c6c4-0926-406b-8c59-4d7790aa33a8.png?v=1790571923
+variants:
+  variant_id | variant_title | option_values | sku | price_pkr | compare_at_price_pkr | discount_pct | available
+  67550589747513 | 250g (1 Premium Glass Jar) | Net Weight=250g (1 Premium Glass Jar) | AAB-SH-250 | 1850.00 | 2100.00 | 11.9 | in_stock
+  67550589780281 | 500g (1 Premium Glass Jar) | Net Weight=500g (1 Premium Glass Jar) | AAB-SH-500 | 2799.00 | 3100.00 | 9.7 | in_stock
+  67550589813049 | 1kg (2 Premium Glass Jars) | Net Weight=1kg (2 Premium Glass Jars) | AAB-SH-1000 | 5199.00 | 5800.00 | 10.4 | in_stock
+description:
+  Experience the rich taste and natural goodness of premium Sidr Honey, carefully sourced and packed to preserve its original purity. Naturally rich in enzymes, antioxidants, vitamins, and minerals, our Sidr Honey contains no added sugar, preservatives, or artificial ingredients. || Every batch is carefully handled to maintain its authentic flavor, aroma, and nutritional value, making it an excellent choice for daily wellness and a healthier lifestyle. || Why You'll Love It ✔ 100% Pure & Natural || ✔ Raw & Unfiltered || ✔ Lab Tested for Purity || ✔ No Added Sugar || ✔ No Preservatives || ✔ Rich in Natural Enzymes || ✔ Carefully Packed in Pakistan || Perfect For • Daily wellness || • Tea & beverages || • Breakfast || • Natural sweetener || • Family use
+--------------------------------------------------------------------------------------------------------------
+PRODUCT 6: AAB-E-ZAR ORGANICS – Nutty Honey Bites
+product_id: 15385830588729 | handle: aab-e-zar-organics-nutty-honey-bites
+url: https://aabezarorganics.com/products/aab-e-zar-organics-nutty-honey-bites
+vendor: AAB-E-ZAR Organics | category: Honey | tags: honey
+published_at: 2026-10-25 | created_at: 2026-10-04
+options: Pack Size (12 Pieces, 18 Pieces)
+images:
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/AAB-E-ZARHoneyNutAssortment.png?v=1791102124
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/ChatGPT_Image_Oct_25_2026_06_11_40_PM.png?v=1792933921
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/AAB-E-ZAR_Nuts_Honey_Display.png?v=1792933933
+variants:
+  variant_id | variant_title | option_values | sku | price_pkr | compare_at_price_pkr | discount_pct | available
+  67595659804985 | 12 Pieces | Pack Size=12 Pieces | none | 1199.00 | 1500.00 | 20.1 | in_stock
+  67595659837753 | 18 Pieces | Pack Size=18 Pieces | none | 1799.00 | 2200.00 | 18.2 | in_stock
+description:
+  A Little Bite of Nutty Goodness! Discover the delightful taste of AAB-E-ZAR ORGANICS Nutty Honey Bites – a delicious blend of crunchy nuts and naturally sweet honey, crafted into bite-sized treats. || Every bite brings together rich nutty flavours and the delightful sweetness of honey, creating a little treat worth enjoying. || Why You'll Love It - A delightful combination of nuts and honey || - Bite-sized and easy to enjoy || - Perfect for sharing with family and friends || - A thoughtful option for gifting || - Conveniently packed in two sizes || Choose Your Pack - 12 Pieces – Rs. 1,199 || - 18 Pieces – Rs. 1,799 || Small Bites. Big Delight. || AAB-E-ZAR ORGANICS || Pure by Nature. Trusted by Quality.
+--------------------------------------------------------------------------------------------------------------
+PRODUCT 7: AAB-E-ZAR Honey Duo Bundle (500g + 500g)
+product_id: 15379825852729 | handle: aab-e-zar-honey-duo
+url: https://aabezarorganics.com/products/aab-e-zar-honey-duo
+vendor: AAB-E-ZAR Organics | category: Honey | tags: none
+published_at: 2026-09-28 | created_at: 2026-09-28
+options: Title (Default Title)
+images:
+  https://cdn.shopify.com/s/files/1/1016/0671/9801/files/ChatGPTImageJul26_2026_02_25_21PM.png?v=1790571919
+variants:
+  variant_id | variant_title | option_values | sku | price_pkr | compare_at_price_pkr | discount_pct | available
+  67550589550905 | Default Title | Title=Default Title | none | 6499.00 | 8000.00 | 18.8 | in_stock
+description:
+  Experience the perfect combination of nature's finest honey with our exclusive Honey Duo Bundle. || This bundle includes: || 🍯 1 × 500g Pure Sidr Honey || 🌰 1 × 500g Premium Sidr Nutty Honey || Why You'll Love It || ✔ 100% Pure & Natural || ✔ Raw & Unfiltered || ✔ Laboratory Tested || ✔ Carefully Packed for Freshness || ✔ Premium Quality Since 2025 || Whether you're enjoying pure honey or the rich taste of honey-infused premium nuts, this bundle offers the best of both worlds while helping you save more. || Storage Instructions || Store in a cool, dry place. || Do not refrigerate. || Natural crystallization is normal and does not affect quality.
+
+[4] BUNDLES (collection: Bundle Deals)
+bundle_collection_url: https://aabezarorganics.com/collections/bundle-deals | collection_title: Collection: Bundle Deals | products_in_collection: 1
+--------------------------------------------------------------------------------------------------------------
+BUNDLE 1: AAB-E-ZAR Honey Duo Bundle (500g + 500g)
+product_id: 15379825852729 | handle: aab-e-zar-honey-duo | url: https://aabezarorganics.com/products/aab-e-zar-honey-duo
+bundle_price_pkr: 6499.00 | regular_price_sum_pkr: 8000.00 | savings_pkr: 1501.00 | discount_pct: 18.8
+sku: none | available: in_stock | currency: PKR
+bundle_items: 1 x 500g Pure Sidr Honey (Rs. 2,799.00) + 1 x 500g Premium Sidr Nutty Honey (Rs. 3,999.00) | items_price_sum_pkr: 6798.00 | store_compare_at_price_pkr: 8000.00
+image: https://cdn.shopify.com/s/files/1/1016/0671/9801/files/ChatGPTImageJul26_2026_02_25_21PM.png?v=1790571919
+description:
+  Experience the perfect combination of nature's finest honey with our exclusive Honey Duo Bundle. || This bundle includes: || 🍯 1 × 500g Pure Sidr Honey || 🌰 1 × 500g Premium Sidr Nutty Honey || Why You'll Love It || ✔ 100% Pure & Natural || ✔ Raw & Unfiltered || ✔ Laboratory Tested || ✔ Carefully Packed for Freshness || ✔ Premium Quality Since 2025 || Whether you're enjoying pure honey or the rich taste of honey-infused premium nuts, this bundle offers the best of both worlds while helping you save more. || Storage Instructions || Store in a cool, dry place. || Do not refrigerate. || Natural crystallization is normal and does not affect quality.
+
+[5] CONTACTS
+store_name: AAB-E-ZAR Organics
+website: https://aabezarorganics.com
+contact_page_url: https://aabezarorganics.com/pages/contact
+email: aabezarorganics@gmail.com
+phone: +92 339 0454509
+location: Lahore, Punjab, Pakistan
+business_hours: Monday - Sunday, 9:00 AM - 9:00 PM (PKT)
+instagram: https://www.instagram.com/aabezarorganics/
+facebook: (link on site is a placeholder, no usable profile URL)
+tiktok: (link on site is a placeholder, no account URL)
+contact_form_fields: Full Name (required) | Email Address (required) | Phone Number (optional) | Message (required)
+trust_badges: Every Batch Verified | 100% Pure | Secure Checkout | Fast Delivery Across Pakistan
+about: Pakistani organic honey brand; name means 'golden water'; 100% organic, ethically sourced; about page: https://aabezarorganics.com/pages/about-us
+
+[6] DATA QUALITY NOTES (cleaned)
+1. Prices converted from Shopify minor units (÷100); verified against rendered prices (e.g. 185000 -> Rs. 1,850.00).
+2. Email on site's mailto link is missing the '@' (aabezarorganicsgmail.com); corrected to aabezarorganics@gmail.com.
+3. FIXED: Swapped descriptions of 'Premium Nutty Sidr Honey' (Product 2) and 'Premium Nutty Shaftal Honey' (Product 3) have been matched to their proper titles and honey base ingredients.
+4. FIXED: Minor copy typo in Product 6 ('Nutty Honey Bites') corrected from 'three sizes' to 'two sizes' to match the two available variants (12 Pieces and 18 Pieces).
+5. Honey type spelling varies on site: URL uses 'shiftal', content uses 'Shaftal'; kept as source so product URLs remain valid.
+6. Facebook and TikTok footer links are theme placeholders without account URLs; only Instagram is complete.
+7. Product 'AAB-E-ZAR Premium Nutty Shaftal Honey' uses handle aab-e-zar-premium-nutty-honey; title is authoritative.
+8. Contact page contains theme placeholder email 'your@email.com' and phone '+92 300 1234567'; excluded from records above.
+9. All 7 products were in stock at scrape time; variant stock quantities are not exposed publicly by this store.
+10. Bundle savings use the store's own compare-at price (Rs. 8,000); sum of current single-unit 500g prices is Rs. 6,798 (exact 500g prices listed in [4]).

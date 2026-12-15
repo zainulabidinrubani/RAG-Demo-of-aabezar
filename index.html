@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AAB-E-ZAR Organics — Pure Raw Pakistani Honey & AI Concierge Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #FAF6EE;
+      --bg-card: #FFFFFF;
+      --honey-gold: #C88A2E;
+      --honey-amber: #A66A18;
+      --honey-light: #F3E5C8;
+      --forest-deep: #1E2B22;
+      --forest-muted: #4A5A4E;
+      --border-warm: #E7DCC8;
+      --whatsapp-green: #1F8E4D;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--forest-deep);
+      line-height: 1.6;
+    }
+
+    /* Announcement Bar */
+    .announcement-bar {
+      background: var(--forest-deep);
+      color: #F7E8CC;
+      text-align: center;
+      font-size: 0.82rem;
+      padding: 8px 16px;
+      letter-spacing: 0.4px;
+    }
+
+    /* Header */
+    header {
+      background: rgba(250, 246, 238, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-warm);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .nav-wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--forest-deep);
+      text-decoration: none;
+      letter-spacing: 1px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-logo span { color: var(--honey-gold); }
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--forest-deep);
+      font-weight: 500;
+      font-size: 0.92rem;
+    }
+    .btn-dev {
+      background: var(--honey-light);
+      color: var(--honey-amber);
+      border: 1px solid var(--honey-gold);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px 48px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--honey-light);
+      color: var(--honey-amber);
+      font-weight: 600;
+      font-size: 0.78rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.35rem;
+      line-height: 1.12;
+      margin-bottom: 18px;
+      color: var(--forest-deep);
+    }
+    .hero h1 em { color: var(--honey-gold); font-style: italic; }
+    .hero p {
+      color: var(--forest-muted);
+      font-size: 1.05rem;
+      margin-bottom: 28px;
+      max-width: 560px;
+    }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--honey-gold);
+      color: #fff;
+      border: none;
+      padding: 13px 26px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn-primary:hover { background: var(--honey-amber); }
+    .btn-outline {
+      background: transparent;
+      color: var(--forest-deep);
+      border: 1.5px solid var(--forest-deep);
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .hero-card {
+      background: linear-gradient(145deg, #243328 0%, #17211A 100%);
+      color: #FAF6EE;
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 20px 45px rgba(30, 43, 34, 0.16);
+      border: 1px solid rgba(200, 138, 46, 0.35);
+    }
+    .hero-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.65rem;
+      color: #F4C97A;
+      margin-bottom: 14px;
+    }
+    .trust-list { list-style: none; display: grid; gap: 12px; font-size: 0.92rem; }
+    .trust-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: #E7E0D2;
+    }
+    .trust-dot { color: #F4C97A; font-weight: bold; }
+
+    /* Products Grid */
+    .section {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 36px 24px 64px;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 28px;
+    }
+    .section-head h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.3rem;
+    }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-warm);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .product-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px rgba(166, 106, 24, 0.1);
+    }
+    .jar-art {
+      height: 145px;
+      border-radius: 12px;
+      background: radial-gradient(circle at 50% 35%, #F8DFAA, #D99B38);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--forest-deep);
+      margin-bottom: 16px;
+      text-align: center;
+      padding: 12px;
+    }
+    .product-card h3 { font-size: 1.1rem; margin-bottom: 6px; }
+    .product-card p { font-size: 0.87rem; color: var(--forest-muted); margin-bottom: 16px; }
+    .ask-btn {
+      width: 100%;
+      background: var(--bg-cream);
+      border: 1px solid var(--honey-gold);
+      color: var(--honey-amber);
+      font-weight: 600;
+      padding: 9px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .ask-btn:hover { background: var(--honey-gold); color: #fff; }
+
+    /* FastAPI Diagnostic Panel */
+    .api-panel {
+      max-width: 1200px;
+      margin: 0 auto 80px;
+      padding: 24px;
+      background: #FFFDF9;
+      border: 1px solid var(--border-warm);
+      border-radius: 16px;
+      display: none;
+    }
+    .api-panel.open { display: block; }
+    .api-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0;
+    }
+    .api-controls button {
+      background: var(--forest-deep);
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .store-key-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .store-key-row input {
+      padding: 8px 12px;
+      border: 1px solid var(--border-warm);
+      border-radius: 6px;
+      font-size: 0.85rem;
+      flex: 1;
+      min-width: 200px;
+    }
+    pre#apiOutput {
+      background: #18201B;
+      color: #E5F2E8;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      max-height: 280px;
+      overflow: auto;
+      white-space: pre-wrap;
+    }
+
+    /* Floating Chat Widget */
+    .chat-launcher {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--honey-gold);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 14px 22px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      box-shadow: 0 10px 28px rgba(166, 106, 24, 0.35);
+      cursor: pointer;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .chat-window {
+      position: fixed;
+      bottom: 86px;
+      right: 24px;
+      width: 390px;
+      max-width: calc(100vw - 32px);
+      height: 540px;
+      background: #fff;
+      border: 1px solid var(--border-warm);
+      border-radius: 18px;
+      box-shadow: 0 18px 48px rgba(30, 43, 34, 0.22);
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+      z-index: 50;
+    }
+    .chat-window.open { display: flex; }
+    .chat-header {
+      background: var(--forest-deep);
+      color: #FAF6EE;
+      padding: 15px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .chat-header h4 { font-size: 0.98rem; color: #F4C97A; }
+    .chat-header small { font-size: 0.75rem; color: #C9D3CC; display: block; }
+    .chat-close {
+      background: none;
+      border: none;
+      color: #FAF6EE;
+      font-size: 1.3rem;
+      cursor: pointer;
+    }
+    .chat-messages {
+      flex: 1;
+      padding: 16px;
+      overflow-y: auto;
+      background: var(--bg-cream);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .msg {
+      max-width: 85%;
+      padding: 10px 14px;
+      border-radius: 14px;
+      font-size: 0.88rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .msg.bot {
+      background: #fff;
+      border: 1px solid var(--border-warm);
+      align-self: flex-start;
+      color: var(--forest-deep);
+    }
+    .msg.user {
+      background: var(--honey-gold);
+      color: #fff;
+      align-self: flex-end;
+    }
+    .tool-badge {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 0.7rem;
+      background: var(--honey-light);
+      color: var(--honey-amber);
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .quick-chips {
+      padding: 8px 12px;
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      background: #FAF6EE;
+      border-top: 1px solid var(--border-warm);
+    }
+    .chip {
+      white-space: nowrap;
+      font-size: 0.75rem;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--honey-gold);
+      background: #fff;
+      color: var(--honey-amber);
+      cursor: pointer;
+    }
+    .chat-input-row {
+      display: flex;
+      padding: 10px;
+      background: #fff;
+      border-top: 1px solid var(--border-warm);
+      gap: 8px;
+    }
+    .chat-input-row input {
+      flex: 1;
+      border: 1px solid var(--border-warm);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 0.88rem;
+      outline: none;
+    }
+    .chat-input-row button {
+      background: var(--forest-deep);
+      color: #fff;
+      border: none;
+      padding: 0 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; padding-top: 36px; }
+      .hero h1 { font-size: 2.5rem; }
+      .nav-links a { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="announcement-bar">
+    100% Pure, Unheated & Lab-Tested Pakistani Honey — Direct from Lahore | WhatsApp Orders: +92 339 0454509
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="brand-logo">AAB-E-ZAR <span>ORGANICS</span></a>
+      <div class="nav-links">
+        <a href="#collection">Our Honey</a>
+        <a href="https://aabezarorganics.com" target="_blank">Official Store</a>
+        <button class="btn-dev" onclick="toggleApiPanel()">API & RAG Diagnostics</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <span class="badge">Harvested in Pakistan • Lab Certified</span>
+      <h1>Nature’s Liquid Gold, <em>Unfiltered & Raw</em></h1>
+      <p>
+        From wild Karak Sidr blossoms to nutrient-rich Shaftal nectar and dry-fruit infusions—experience authentic Pakistani honey with zero sugar adulteration.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="openChatWithPrompt('What are the current prices and pack sizes for Sidr and Shaftal honey?')">
+          Ask AI Concierge Live Prices
+        </button>
+        <a class="btn-outline" href="https://wa.me/923390454509" target="_blank">
+          Order on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <h3>Why Aab-E-Zar Organics?</h3>
+      <ul class="trust-list">
+        <li><span class="trust-dot">✦</span> <span><strong>100% Lab-Tested Purity:</strong> Verified moisture, HMF, and sucrose compliance.</span></li>
+        <li><span class="trust-dot">✦</span> <span><strong>Raw & Unheated:</strong> Retains natural pollen, enzymes, and antioxidants.</span></li>
+        <li><span class="trust-dot">✦</span> <span><strong>Live Shopify Sync:</strong> Ask our AI assistant for real-time PKR prices, bundle discounts, and stock status.</span></li>
+        <li><span class="trust-dot">✦</span> <span><strong>Customer Care:</strong> Mon–Sun, 9:00 AM – 9:00 PM PKT (+92 339 0454509).</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Developer / FastAPI Endpoint Tester Panel -->
+  <section id="apiPanel" class="api-panel">
+    <h3>FastAPI Backend & Agentic RAG Inspector</h3>
+    <p style="font-size:0.85rem; color:var(--forest-muted);">
+      Test all backend routes: <code>/health</code>, <code>/rag/check</code>, <code>/rag/answer</code>, <code>/store/config</code>, and <code>/system/check</code>.
+    </p>
+
+    <div class="api-controls">
+      <button onclick="callEndpoint('GET', '/health')">1. GET /health (All API Keys)</button>
+      <button onclick="callEndpoint('POST', '/rag/check', {query: 'honey purity and lab testing', k: 3})">2. POST /rag/check</button>
+      <button onclick="callEndpoint('GET', '/rag/answer?query=crystallization%20storage&k=2')">3. GET /rag/answer</button>
+      <button onclick="callEndpoint('GET', '/store/config')">5. GET /store/config</button>
+      <button onclick="callEndpoint('POST', '/system/check', {test_query: 'Price of 500g Sidr honey?'})">6. POST /system/check (Full)</button>
+    </div>
+
+    <div class="store-key-row">
+      <input id="storeUrlInput" type="text" value="https://aabezarorganics.com" placeholder="Shopify Store URL" />
+      <input id="storeKeyInput" type="password" placeholder="Optional Backend Storefront API Key" />
+      <button class="btn-primary" style="padding:8px 16px;" onclick="saveStoreConfig()">4. POST /store/config</button>
+    </div>
+
+    <pre id="apiOutput">Click any FastAPI route button above to inspect live JSON output...</pre>
+  </section>
+
+  <!-- Signature Products -->
+  <section id="collection" class="section">
+    <div class="section-head">
+      <div>
+        <h2>Signature Harvests</h2>
+        <p style="color:var(--forest-muted); font-size:0.92rem;">Click any jar to check live PKR pricing & availability via our LangGraph agent.</p>
+      </div>
+    </div>
+
+    <div class="products-grid">
+      <div class="product-card">
+        <div>
+          <div class="jar-art">AAB-E-ZAR<br>Premium Sidr Honey</div>
+          <h3>Premium Sidr (Beri) Honey</h3>
+          <p>Rich, caramel-toned monofloral honey prized for immunity and medicinal potency.</p>
+        </div>
+        <button class="ask-btn" onclick="openChatWithPrompt('What is the live price and available sizes for Premium Sidr Honey?')">
+          Check Live Price & Stock
+        </button>
+      </div>
+
+      <div class="product-card">
+        <div>
+          <div class="jar-art">AAB-E-ZAR<br>Premium Shaftal Honey</div>
+          <h3>Premium Shaftal Honey</h3>
+          <p>Light, floral clover-blossom honey ideal for daily family wellness and morning warm water.</p>
+        </div>
+        <button class="ask-btn" onclick="openChatWithPrompt('Tell me the live price and stock status of Premium Shaftal Honey.')">
+          Check Live Price & Stock
+        </button>
+      </div>
+
+      <div class="product-card">
+        <div>
+          <div class="jar-art">AAB-E-ZAR<br>Nutty Honey Infusion</div>
+          <h3>Premium Nutty Honey</h3>
+          <p>Hand-selected almonds, walnuts, cashews, and pistachios steeped in pure raw honey.</p>
+        </div>
+        <button class="ask-btn" onclick="openChatWithPrompt('What nuts are inside your Nutty Honey and what is its current price?')">
+          Check Ingredients & Price
+        </button>
+      </div>
+
+      <div class="product-card">
+        <div>
+          <div class="jar-art">AAB-E-ZAR<br>Honey Duo Bundle</div>
+          <h3>Signature Honey Bundles</h3>
+          <p>Curated multi-jar value packs combining Sidr and Shaftal honey at bundle savings.</p>
+        </div>
+        <button class="ask-btn" onclick="openChatWithPrompt('What bundle deals are currently in stock and how much do they cost?')">
+          Check Bundle Deals
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating AI Chat Widget -->
+  <button class="chat-launcher" onclick="toggleChat()">
+    🍯 Ask Aab-E-Zar AI
+  </button>
+
+  <div id="chatWindow" class="chat-window">
+    <div class="chat-header">
+      <div>
+        <h4>Aab-E-Zar AI Assistant</h4>
+        <small>Live Shopify Catalog + Lab Purity RAG</small>
+      </div>
+      <button class="chat-close" onclick="toggleChat()">×</button>
+    </div>
+
+    <div id="chatMessages" class="chat-messages">
+      <div class="msg bot">Assalam-o-Alaikum! Welcome to Aab-E-Zar Organics. Ask me about live honey prices (PKR), bundle deals, lab testing, or crystallization care.</div>
+    </div>
+
+    <div class="quick-chips">
+      <button class="chip" onclick="sendQuick('Price of 500g Sidr Honey?')">500g Sidr Price</button>
+      <button class="chip" onclick="sendQuick('Is your honey lab tested?')">Lab Testing</button>
+      <button class="chip" onclick="sendQuick('Why does raw honey crystallize?')">Crystallization</button>
+      <button class="chip" onclick="sendQuick('How can I order on WhatsApp?')">WhatsApp Order</button>
+    </div>
+
+    <div class="chat-input-row">
+      <input id="chatInput" type="text" placeholder="Ask about honey prices, purity..." onkeydown="if(event.key==='Enter') sendMessage()" />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script>
+    const sessionId = "web_demo_" + Math.random().toString(36).substring(2, 9);
+
+    function toggleApiPanel() {
+      document.getElementById("apiPanel").classList.toggle("open");
+    }
+
+    function toggleChat() {
+      document.getElementById("chatWindow").classList.toggle("open");
+    }
+
+    function openChatWithPrompt(text) {
+      document.getElementById("chatWindow").classList.add("open");
+      document.getElementById("chatInput").value = text;
+      sendMessage();
+    }
+
+    function sendQuick(text) {
+      document.getElementById("chatInput").value = text;
+      sendMessage();
+    }
+
+    function appendMessage(text, sender, tools = []) {
+      const box = document.getElementById("chatMessages");
+      const div = document.createElement("div");
+      div.className = "msg " + sender;
+      div.textContent = text;
+
+      if (tools && tools.length > 0) {
+        const badge = document.createElement("div");
+        badge.className = "tool-badge";
+        badge.textContent = "Tools: " + tools.join(", ");
+        div.appendChild(document.createElement("br"));
+        div.appendChild(badge);
+      }
+
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+      return div;
+    }
+
+    async function sendMessage() {
+      const input = document.getElementById("chatInput");
+      const message = input.value.trim();
+      if (!message) return;
+
+      input.value = "";
+      appendMessage(message, "user");
+      const loadingMsg = appendMessage("Checking store knowledge & live catalog...", "bot");
+
+      try {
+        const res = await fetch("/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message, session_id: sessionId })
+        });
+        const data = await res.json();
+        loadingMsg.remove();
+
+        if (!res.ok) {
+          appendMessage("Error: " + (data.detail || "Unable to reach assistant."), "bot");
+          return;
+        }
+        appendMessage(data.answer, "bot", data.tools_used);
+      } catch (err) {
+        loadingMsg.remove();
+        appendMessage("Connection error: Make sure FastAPI (`uvicorn app:app`) is running.", "bot");
+      }
+    }
+
+    async function callEndpoint(method, url, body = null) {
+      const out = document.getElementById("apiOutput");
+      out.textContent = `Calling ${method} ${url}...`;
+      try {
+        const opts = { method, headers: { "Content-Type": "application/json" } };
+        if (body) opts.body = JSON.stringify(body);
+        const res = await fetch(url, opts);
+        const json = await res.json();
+        out.textContent = JSON.stringify(json, null, 2);
+      } catch (err) {
+        out.textContent = "Request failed: " + err.message;
+      }
+    }
+
+    async function saveStoreConfig() {
+      const store_url = document.getElementById("storeUrlInput").value.trim();
+      const api_key = document.getElementById("storeKeyInput").value.trim();
+      await callEndpoint("POST", "/store/config", { store_url, api_key, clear_cache: true });
+    }
+  </script>
+</body>
+</html>

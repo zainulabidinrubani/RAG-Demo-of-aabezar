@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+requests
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-cohere
+langchain-qdrant
+qdrant-client
+langchain-groq
+langchain-google-genai
+langchain-openai
